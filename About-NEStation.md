@@ -1,5 +1,7 @@
 [NEStation](https://rodri042.github.io/nestation) is an web NES emulator frontend (based on [jsnes](https://github.com/bfirsh/jsnes)), which supports two players net play through [WebRTC](https://webrtc.org)'s p2p data channels.
 
+Created by [r-artworks](https://r-artworks.github.io).
+
 # Key features
 - Fullspeed NES Emulation
 - Low-latency online play
