@@ -23,7 +23,7 @@ WebRTC does everything it can to connect you with your partner, but things may f
 
 ## I have stuttering issues
 
-Then you may want to increase the **Buffer size**, in **Settings**. Lower values offer less input lag, but they can produce stuttering if network's latency is not low enough. Try increasing it until it works well.
+Then you may want to increase the **Buffer size**, in **Settings**. Lower values offer less input lag, but they can produce stuttering if network latency is not low enough. Try increasing it until it works well.
 
 ## Some games don't work!
 
