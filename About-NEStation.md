@@ -2,6 +2,12 @@
 
 Created by [r-artworks](https://r-artworks.github.io).
 
+# Screenshots
+
+![nestation-iddle](https://user-images.githubusercontent.com/1631752/60856070-53a96c00-a1dc-11e9-8b42-96b29898f490.png)
+![nestation-playing](https://user-images.githubusercontent.com/1631752/60856076-55732f80-a1dc-11e9-857b-c8284b56d72b.png)
+![nestation-settings](https://user-images.githubusercontent.com/1631752/60856078-57d58980-a1dc-11e9-8f76-6c610d8dabd6.png)
+
 # Key features
 - Fullspeed NES Emulation
 - Low-latency online play
